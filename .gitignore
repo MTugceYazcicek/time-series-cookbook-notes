@@ -1,0 +1,30 @@
+# Python cache dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Sanal ortam klasörleri (ÇOK ÖNEMLİ)
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoint'leri
+.ipynb_checkpoints/
+
+# İşletim sistemi / IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Gizli dosyalar veya API anahtarları
+.env
+*.env
+secrets.ini
+
+# Veri dosyaları (Eğer çok büyüklerse ve reponuzda tutmak istemiyorsanız)
+# *.csv
+# *.parquet
+# milk_production.csv
